@@ -58,6 +58,22 @@ Hai lớp tích cực và tiêu cực được phân bố cân bằng trong các
 
 Dự kiến giữ nguyên tập test chính thức và tách tập validation từ tập train. Tập test chỉ được sử dụng để đánh giá cuối cùng, tránh rò rỉ dữ liệu trong quá trình lựa chọn mô hình.
 
+## Lưu trữ dữ liệu trên Google Drive
+
+- [Thư mục dữ liệu DL-Coursework](https://drive.google.com/drive/folders/1ZkUZOs2apLfbBU3q2xM5ixrUrbVFYVuV)
+- [IMDb — raw](https://drive.google.com/drive/folders/1bRik7_e3WRHEdgg3s8no6chmYvzZ71Of)
+- [GloVe — embeddings](https://drive.google.com/drive/folders/1NHepTGOe3Is39KiTRMl0uGOF6qrX-558)
+
+GitHub quản lý mã nguồn, notebook, báo cáo và cấu hình; Google Drive dành cho dữ liệu và trọng số dung lượng lớn. Các thư mục Drive đã được khởi tạo, nhưng hai file nén cần được tải lên từ máy thực nghiệm. Quyền truy cập Drive do chủ sở hữu cấp khi nộp bài.
+
+Sau khi tải file từ Drive, đặt `aclImdb_v1.tar.gz` vào `data/raw/` và `glove.6B.zip` vào `data/embeddings/`, rồi chạy:
+
+```powershell
+py -3.12 scripts/download_data.py --glove
+```
+
+Không cần commit các file dữ liệu lên GitHub. Giữ nguyên cấu hình .gitignore.
+
 ## 5. Quy trình thực hiện dự kiến
 
 ```mermaid
